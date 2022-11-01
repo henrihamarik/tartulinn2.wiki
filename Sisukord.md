@@ -1,5 +1,5 @@
 # Tere tulemast Tartu linna lehe wikisse!
-
+[Pealeht](https://github.com/henrihamarik/tartulinn2/wiki/Koduleht(-ehk-PEALEHT))
 ## Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Selle lehe eesmärk on tutvustada uutele Tartu kodanikele Tartut.
 ## Kes on tiimiliikmed?
